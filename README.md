@@ -3,7 +3,7 @@
 Estudiante de **Ingeniería en Sistemas de Información** en la UTN (Facultad Regional Mendoza), 4.º año.
 Me interesan el **desarrollo de software**, los **datos** y la **seguridad informática**.
 
-📍 Mendoza, Argentina · 🔎 Buscando mi primera experiencia en IT (pasantía, trainee o junior)
+📍 Mendoza, Argentina · 
 
 ## 🛠️ Tecnologías
 
